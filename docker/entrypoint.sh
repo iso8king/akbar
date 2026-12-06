@@ -7,7 +7,7 @@ cd /var/www/html
 touch database/database.sqlite
 
 # Jalankan migrasi otomatis
-php artisan migrate --force --graceful
+php artisan migrate --force
 
 # Link storage
 php artisan storage:link || true
